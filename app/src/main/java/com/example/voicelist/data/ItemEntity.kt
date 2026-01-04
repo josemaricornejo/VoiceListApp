@@ -1,0 +1,14 @@
+package com.example.voicelist.data
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "items")
+data class ItemEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val listId: Long,
+    val text: String,
+    val checked: Boolean = false,
+    val position: Int = 0,
+    val createdAt: Long = System.currentTimeMillis()
+)

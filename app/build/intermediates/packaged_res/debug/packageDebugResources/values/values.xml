@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="md_theme_light_background">#FCFCFF</color>
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_inverseOnSurface">#F0F0F3</color>
+    <color name="md_theme_light_inversePrimary">#8DCDFF</color>
+    <color name="md_theme_light_inverseSurface">#2E3133</color>
+    <color name="md_theme_light_onBackground">#1A1C1E</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onErrorContainer">#410002</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_onPrimaryContainer">#001E30</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_onSecondaryContainer">#0C1D29</color>
+    <color name="md_theme_light_onSurface">#1A1C1E</color>
+    <color name="md_theme_light_onSurfaceVariant">#42474E</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_onTertiaryContainer">#201634</color>
+    <color name="md_theme_light_outline">#72777F</color>
+    <color name="md_theme_light_outlineVariant">#C2C7CF</color>
+    <color name="md_theme_light_primary">#006495</color>
+    <color name="md_theme_light_primaryContainer">#CBE6FF</color>
+    <color name="md_theme_light_scrim">#000000</color>
+    <color name="md_theme_light_secondary">#50606E</color>
+    <color name="md_theme_light_secondaryContainer">#D3E5F5</color>
+    <color name="md_theme_light_shadow">#000000</color>
+    <color name="md_theme_light_surface">#FCFCFF</color>
+    <color name="md_theme_light_surfaceTint">#006495</color>
+    <color name="md_theme_light_surfaceVariant">#DEE3EB</color>
+    <color name="md_theme_light_tertiary">#65587B</color>
+    <color name="md_theme_light_tertiaryContainer">#EBDDFF</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_item_manual_hint">Añadir ítem rápido</string>
+    <string name="add_items_voice">Añadir por voz</string>
+    <string name="add_list">Añadir lista</string>
+    <string name="app_name">VoiceListApp</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="confirm_delete_list">¿Eliminar esta lista?</string>
+    <string name="custom_icon">Icono personalizado</string>
+    <string name="delete">Borrar</string>
+    <string name="empty_lists">Aún no tienes listas. Toca + para crear una.</string>
+    <string name="icon_option_agenda">Agenda</string>
+    <string name="icon_option_cart">Carrito</string>
+    <string name="icon_option_star">Estrella</string>
+    <string name="list_name_hint">Nombre de la lista</string>
+    <string name="list_options">Opciones</string>
+    <string name="lists_title">Listas</string>
+    <string name="pick_icon_gallery">Elegir icono de galería</string>
+    <string name="start_recording">Iniciar grabación</string>
+    <style name="Theme.VoiceListApp" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_light_onPrimaryContainer</item>
+
+        
+        <item name="colorSecondary">@color/md_theme_light_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_light_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_light_onSecondaryContainer</item>
+
+        
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+        
+    </style>
+</resources>

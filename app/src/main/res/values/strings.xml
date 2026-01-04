@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoiceListApp</string>
+    <string name="start_recording">Iniciar grabación</string>
+    <string name="lists_title">Listas</string>
+    <string name="add_list">Añadir lista</string>
+    <string name="list_name_hint">Nombre de la lista</string>
+    <string name="add_items_voice">Añadir por voz</string>
+    <string name="delete">Borrar</string>
+    <string name="confirm_delete_list">¿Eliminar esta lista?</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="empty_lists">Aún no tienes listas. Toca + para crear una.</string>
+    <string name="add_item_manual_hint">Añadir ítem rápido</string>
+    <string name="icon_option_agenda">Agenda</string>
+    <string name="icon_option_cart">Carrito</string>
+    <string name="icon_option_star">Estrella</string>
+    <string name="list_options">Opciones</string>
+    <string name="pick_icon_gallery">Elegir icono de galería</string>
+    <string name="custom_icon">Icono personalizado</string>
+</resources>
